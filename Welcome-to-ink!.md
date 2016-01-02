@@ -1,0 +1,1 @@
+ink is a flexible and graceful prototype-based language with simple grammar.
